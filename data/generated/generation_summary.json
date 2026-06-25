@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "source_rows": 500,
+  "generated_transitions": 100000,
+  "episodes": 6250,
+  "season_weeks": 16,
+  "columns": 40,
+  "terminal_transitions": 6250,
+  "crop_combination_counts": {
+    "maize+beans+pumpkin": 3183,
+    "maize+beans": 1055,
+    "maize+pumpkin": 770,
+    "beans+pumpkin": 593,
+    "maize": 245,
+    "pumpkin": 204,
+    "beans": 200
+  },
+  "risk_level_counts_terminal": {
+    "low": 4982,
+    "medium": 929,
+    "high": 339
+  },
+  "mean_terminal_total_yield_kg_ha": 2001.295,
+  "mean_terminal_ler": 0.8834,
+  "notes": [
+    "The supplied CSV seeds environmental distributions.",
+    "Crop interaction and yield equations are transparent simulator assumptions.",
+    "PPO will generate additional online transitions during training."
+  ]
+}

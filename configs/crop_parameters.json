@@ -1,0 +1,112 @@
+{
+  "model_status": "School-project simulator assumptions; not field-trial measurements",
+  "crops": {
+    "maize": {
+      "duration_weeks": 16,
+      "optimal_temperature_c": [20, 30],
+      "tolerable_temperature_c": [15, 35],
+      "seasonal_water_mm": [400, 800],
+      "base_monocrop_yield_kg_ha": 4500,
+      "critical_stage_weeks": [7, 8, 9],
+      "water_sensitivity": 1.0,
+      "heat_sensitivity": 0.85,
+      "spacing_presets_cm": {
+        "compact": [60, 25],
+        "recommended": [75, 30],
+        "wide": [90, 40]
+      }
+    },
+    "beans": {
+      "duration_weeks": 12,
+      "optimal_temperature_c": [18, 28],
+      "tolerable_temperature_c": [14, 33],
+      "seasonal_water_mm": [300, 500],
+      "base_monocrop_yield_kg_ha": 1800,
+      "critical_stage_weeks": [5, 6, 7],
+      "water_sensitivity": 0.85,
+      "heat_sensitivity": 0.9,
+      "nitrogen_fixation_bonus": 0.08,
+      "spacing_presets_cm": {
+        "compact": [40, 10],
+        "recommended": [50, 15],
+        "wide": [60, 20]
+      }
+    },
+    "pumpkin": {
+      "duration_weeks": 14,
+      "optimal_temperature_c": [20, 30],
+      "tolerable_temperature_c": [16, 35],
+      "seasonal_water_mm": [400, 700],
+      "base_monocrop_yield_kg_ha": 7000,
+      "critical_stage_weeks": [6, 7, 8],
+      "water_sensitivity": 1.1,
+      "heat_sensitivity": 0.75,
+      "soil_cover_moisture_bonus": 0.07,
+      "spacing_presets_cm": {
+        "compact": [100, 75],
+        "recommended": [150, 100],
+        "wide": [200, 150]
+      }
+    }
+  },
+  "soils": {
+    "sandy": {
+      "water_holding_factor": 0.68,
+      "drainage_factor": 1.2,
+      "fertility_factor": 0.84
+    },
+    "loam": {
+      "water_holding_factor": 1.0,
+      "drainage_factor": 1.0,
+      "fertility_factor": 1.0
+    },
+    "clay": {
+      "water_holding_factor": 1.18,
+      "drainage_factor": 0.76,
+      "fertility_factor": 0.96
+    }
+  },
+  "layouts": {
+    "alternating_rows": {
+      "competition_factor": 0.95,
+      "water_efficiency_bonus": 0.04,
+      "diversity_bonus": 0.05
+    },
+    "paired_rows": {
+      "competition_factor": 0.92,
+      "water_efficiency_bonus": 0.03,
+      "diversity_bonus": 0.04
+    },
+    "three_sisters_clusters": {
+      "competition_factor": 0.9,
+      "water_efficiency_bonus": 0.08,
+      "diversity_bonus": 0.08
+    },
+    "pumpkin_border": {
+      "competition_factor": 0.97,
+      "water_efficiency_bonus": 0.05,
+      "diversity_bonus": 0.04
+    }
+  },
+  "sources": [
+    {
+      "name": "Provided Smart Farming Crop Yield CSV",
+      "use": "Seed distributions for temperature, rainfall, soil moisture, pH, humidity and sunlight"
+    },
+    {
+      "name": "FAO AquaCrop",
+      "url": "https://www.fao.org/aquacrop/en/",
+      "use": "Conceptual reference for water-driven crop growth and yield response"
+    },
+    {
+      "name": "CHIRPS",
+      "url": "https://www.chc.ucsb.edu/data/chirps",
+      "use": "Recommended future source for Sahel rainfall calibration"
+    },
+    {
+      "name": "NASA POWER API",
+      "url": "https://power.larc.nasa.gov/docs/services/api/",
+      "use": "Recommended future source for temperature and solar calibration"
+    }
+  ]
+}
